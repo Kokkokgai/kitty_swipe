@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Paws & Preferences — Kitty Swipe</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="app" id="app">
+    <header>
+      <h1>Paws & Preferences</h1>
+      <p id="counter">0 / 0</p>
+    </header>
+
+    <div class="stage" id="stage">
+      </div>
+
+    <div class="controls" id="controls">
+      <button class="btn" id="dislikeBtn">❌</button>
+      <button class="btn" id="rewindBtn">↩️</button>
+      <button class="btn" id="likeBtn">❤️</button>
+    </div>
+
+    <div class="summary" id="summary" style="display:none;">
+      <h2 id="summaryTitle">You liked 0 cats</h2>
+      <div class="liked-list" id="likedList"></div>
+      <div style="display:flex;gap:8px;">
+        <button class="btn" id="restartBtn">Try Again</button>
+        <a class="btn" id="downloadBtn" style="text-decoration:none;" href="#" download="liked-cats.txt">Download</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
